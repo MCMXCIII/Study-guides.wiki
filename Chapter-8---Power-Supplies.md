@@ -1,5 +1,22 @@
 ##Power Supplies
 
+### The Basics 
+Basic math for Watts, Apms and Voltage.
+Watts = V*A(or Volts times Amps)
+
+DC Stands for "Direct Current" means electricity is controlled and is uniform in it's transmission.
+DC current flow in only one direction. 
+AC stands for "Alternating Current" meaning electricity is sent in is raw and unfiltered state.
+AC current generally flows in has electrons flowing back and forth.
+
+Having basic understanding of insulators and conductors. Conductors generally have a easy time conducting electricity and insulators generally stop the flow of electricity.
+
+### Powering the PC
+
+Most motherboards can't handle AC(Alternating Current) and because of this AC is converted to DC(Direct Current) for the motherboard and other component to prevent shorting most of these components.
+
+A multimeter would be used to check voltages of different components. This would be useful when testing country deaults electrical standard for the US the standard is 110 to 120 volts at 60 hertz and the standard for europe is between 115 to 230 volts at 50 Hz. Testing these with a multimeter.
+
 **Sata Power**
 15- PIN power
 3.3,5 and 12 volts
