@@ -3,5 +3,5 @@ This is a wiki for Study guides and notes of the Per Scholas A+ course details f
 
 Most of the notes will be based of a classmate(due to my terrible notetaking skills. 
 
-The guide will consist of notes taken by a classmate during class writee below in block quotes.
+The guide will consist of notes taken by a classmate during class writen below in block quotes.
 
