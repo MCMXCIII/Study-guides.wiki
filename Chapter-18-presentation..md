@@ -17,3 +17,10 @@ When it comes to security using Virtulization to do away with malware by simpley
 
 **Research**
 Can also be used to replicate a problem faced in many different operating system.
+
+## Implementing Virtualization
+**Meet The HyperVisior**
+Implemented with a host machine and a hyper-visor. A hyper visior is software that allows the system to use virtualization. Windows has it's own specialized version of a hypervisior designed for windows. Other types of hypervisors include Vmware,VirtualBox and Virt.
+
+**Emulation versus Virtulization**
+
