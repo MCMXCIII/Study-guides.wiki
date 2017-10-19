@@ -11,7 +11,7 @@ Similar to the last topic/slide. The combination of hardware from all the physic
 ### System Management
 Managing Systems becomes much easier when using virtualization. When adding new users and making sure a machine is imaged with the software they need without installing software with cd's and waiting for downloads or installs. Just have an Imaged VM with all of the configured settings and software and start an instance of the VM.
 
-###Security
+### Security
 When it comes to security using Virtulization to do away with malware by simpley shutting down your VM and starting up a clean version of the VM image.
 
 
