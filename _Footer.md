@@ -1,0 +1,1 @@
+These notes are not reflective of Per Scholas curriculum, I am not an instructor of Per Scholas, This Page and information is that of my own and or classmate's information contributive of the inoformation presented. 
