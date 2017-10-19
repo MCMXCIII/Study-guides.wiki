@@ -29,4 +29,4 @@ provides 3.3,5 and 12v
 
 
 ### Messor Videos 
-[Power Connect](https://www.professormesser.com/free-a-plus-training/220-901/computer-power-connectors/)
+[Power Connectors](https://www.professormesser.com/free-a-plus-training/220-901/computer-power-connectors/)
