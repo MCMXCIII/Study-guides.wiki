@@ -23,4 +23,11 @@ Can also be used to replicate a problem faced in many different operating system
 Implemented with a host machine and a hyper-visor. A hyper visior is software that allows the system to use virtualization. Windows has it's own specialized version of a hypervisior designed for windows. Other types of hypervisors include Vmware,VirtualBox and Virt.
 
 **Emulation versus Virtulization**
-Virtualization takes the hardware of the host system and gives some of the resources to a virtual machine. So if you have an intel machine a hypervisor creates a machine exactly like the host and it cannot act like any other type of device. Emulation is very different from virtualization. An emulator is software or hardware
+Virtualization takes the hardware of the host system and gives some of the resources to a virtual machine. So if you have an intel machine a hypervisor creates a machine exactly like the host and it cannot act like any other type of device. Emulation is very different from virtualization. An emulator is software or hardware that converts  the commands  to and from the host machine into an entirely different platform like using an Game Boy Advanced emulator to play Pokemon.
+
+**Client Side Virtulization**
+Client side virtulization is running a virtual machine from a local machine(we did this in class)
+and we use this currently to use our VMs in class.
+
+**Hardware Support**
+Hardware Support is hardware required to support virtulization.
