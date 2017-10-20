@@ -54,4 +54,7 @@ provides 3.3,5 and 12v
 
 ### Messor Videos 
 [Power Connectors](https://www.professormesser.com/free-a-plus-training/220-901/computer-power-connectors/)
+
+
+
 You should also consuly mike meyers videos for totalsem and don't forget the click simulations.
