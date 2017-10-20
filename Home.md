@@ -5,5 +5,5 @@ Most of the notes will be based of a classmate(due to my terrible notetaking ski
 
 The guide will consist of notes taken by a classmate during class writen below in block quotes.
 For everyone in my class and future classes. Read the quotes below.
-> What would COMTIA do?
+> What would COMPTIA do?
 >     -  Mike Boggs
