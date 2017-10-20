@@ -5,4 +5,5 @@ Most of the notes will be based of a classmate(due to my terrible notetaking ski
 
 The guide will consist of notes taken by a classmate during class writen below in block quotes.
 
-> Test,test,test.
+> What would COMTIA do
+>     -Mike Boggs
