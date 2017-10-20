@@ -57,4 +57,4 @@ provides 3.3,5 and 12v
 
 
 
-You should also consuly mike meyers videos for totalsem and don't forget the click simulations.
+You should also consult mike meyers videos for totalsem and don't forget the click simulations.
